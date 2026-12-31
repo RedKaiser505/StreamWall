@@ -1,0 +1,6 @@
+{
+  "name": "StreamWall",
+  "description": "A private multi-stream viewing grid for SFW live streams, custom embeds, HLS feeds, and direct videos with saved walls and defaults.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
